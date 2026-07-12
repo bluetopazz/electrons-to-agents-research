@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ronnieslab.com/schemas/e2a-trace-record.schema.json",
+  "title": "E2A Trace Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["run_id", "event_id", "layer", "event_type", "monotonic_time_ns", "provenance"],
+  "properties": {
+    "run_id": {"type": "string"},
+    "event_id": {"type": "string"},
+    "request_id": {"type": ["string", "null"]},
+    "agent_node_id": {"type": ["string", "null"]},
+    "parent_event_ids": {"type": "array", "items": {"type": "string"}},
+    "layer": {"enum": ["memory", "kernel", "kv_cache", "scheduler", "agent", "outcome"]},
+    "event_type": {"type": "string"},
+    "monotonic_time_ns": {"type": "integer", "minimum": 0},
+    "value": {"type": ["number", "integer", "string", "boolean", "null"]},
+    "unit": {"type": ["string", "null"]},
+    "provenance": {"enum": ["measured", "simulated", "estimated", "assumed"]},
+    "uncertainty": {"type": ["object", "null"]},
+    "configuration_id": {"type": ["string", "null"]}
+  }
+}

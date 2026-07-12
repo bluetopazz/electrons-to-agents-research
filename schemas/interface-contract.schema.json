@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ronnieslab.com/schemas/e2a-interface-contract.schema.json",
+  "title": "E2A Interface Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["interface_id", "producer", "consumer", "semantic", "unit", "timescale", "provenance", "valid_domain"],
+  "properties": {
+    "interface_id": {"type": "string"},
+    "producer": {"type": "string"},
+    "consumer": {"type": "string"},
+    "semantic": {"type": "string"},
+    "unit": {"type": "string"},
+    "timescale": {"type": "string"},
+    "provenance": {"enum": ["measured", "simulated", "cited", "estimated", "assumed"]},
+    "valid_domain": {"type": "string"},
+    "uncertainty": {"type": ["object", "null"]},
+    "transformation": {"type": ["string", "null"]},
+    "instrument": {"type": ["string", "null"]}
+  }
+}
