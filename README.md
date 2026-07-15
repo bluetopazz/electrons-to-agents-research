@@ -1,58 +1,87 @@
 # Electrons to Agents
 
-**A public research archive for cross-layer AI systems methodology.**
+**A public research archive for cross-layer, state-aware AI systems.**
 
-Electrons to Agents (E2A) studies how constraints move through AI systems: from physical compute and memory, through kernels and serving infrastructure, into agent programs and end-to-end outcomes.
+Electrons to Agents (E2A) studies how constraints move from physical compute
+and numerical execution into stateful software, governed proposals, and agent
+decisions. The program asks whether those layers can be composed without losing
+units, uncertainty, provenance, authorization, fallback behavior, or the right
+to abstain.
 
-This repository contains research methods, bounded study designs, interface specifications, and claim standards. It intentionally contains no private implementation platform and no unexecuted result claims.
+> E2A is a cross-layer research method, not a claim that one representation
+> replaces hardware models, runtimes, policy systems, or agent architectures.
+> Each layer retains a bounded contract, and system-level claims are admitted
+> only when the complete path survives declared evidence gates.
 
-## First bounded case study
+## Read first
 
-The first study follows one measurable path:
+- [Public research note](papers/electrons-to-agents.pdf)
+- [Research note source](papers/ELECTRONS_TO_AGENTS.md)
+- [Canonical claim](CLAIM.md)
+- [Evidence ledger](EVIDENCE_LEDGER.md)
+- [Limitations](LIMITATIONS.md)
+- [Sanitized case-study summary](evidence/case-summary.csv)
+- [Research method](research/method.md)
+- [Claim policy](research/claim-policy.md)
+
+## Program map
 
 ```text
-memory hierarchy
--> attention kernel
--> KV-cache state
--> serving scheduler
--> agent program
--> job-completion time
+physical and numerical constraints
+        -> state-aware execution
+        -> authorized operational state
+        -> authenticated candidate surfaces
+        -> evidence-backed proposal
+        -> approval, commit, rollback, or abstention
 ```
 
-The study asks whether a typed, hybrid constraint graph can predict end-to-end job-completion time and regime changes more accurately than additive latency accounting or adjacent-layer models.
+The numerical layer never receives identity, unrestricted evidence, or commit
+authority. The governed host retains those responsibilities and may fall back
+to an exact electronic path or abstain when a trust or validity gate fails.
 
-**Current status:** protocol ready; empirical execution deferred pending a controlled multi-configuration environment. See [Case Study 01](research/case-study-01/README.md).
+## What the evidence currently supports
 
-## Research position
+- A strong conventional stateful control reproduced the declared lifecycle
+  capabilities, narrowing the novelty claim to representation and composition.
+- In one preregistered Python branch workload, a resident overlay reduced
+  median phase latency by 23.5% and peak traced allocation by 8.3%; total RSS
+  and implementation complexity did not improve.
+- Early simulated sparse-decision studies failed reliability gates. A later
+  deterministic boundary certificate reached zero false-safe decisions in the
+  tested held-out cohorts while retaining a 3.91% high-resolution access bound.
+- A governed software/simulator stack passed its declared semantic, trust,
+  fallback, approval, commit, and rollback gates. This is vertical software
+  closure, not autonomous action or optical hardware advantage.
+- A reflexive controller preserved safety and rollback but lost to its strong
+  planning control. A later predictive representation matched the control
+  objective within the declared tolerance using fewer exact action evaluations,
+  but the held-out cohort is still too small for a broad claim.
 
-E2A is not a claim to replace Roofline analysis, accelerator cost models, compiler systems, inference engines, or agent runtimes. It is a proposed composition method for connecting evidence from these layers while preserving units, uncertainty, validity domains, and causal limits.
+## Archive boundary
 
-The central representation is a **typed hybrid constraint graph**:
+This repository is the curated public surface. It contains methods, papers,
+schemas, claim boundaries, and sanitized aggregate evidence. Product-specific
+operational compilers, private datasets, customer workflows, credentials, raw
+timing logs, machine paths, and commercial implementation details are excluded.
 
-- Nodes are bounded local models.
-- Edges are explicit interface contracts.
-- State may be continuous, discrete, observed, latent, or uncertain.
-- Constraint propagation is evaluated through interventions and regime changes, not analogy.
-- Claims are admitted only when they survive predefined evidence gates.
+The public result is a research direction with bounded evidence, not a finished
+framework. The strongest open questions are physical-device validation,
+independent reproduction, broader workload transfer, stronger conventional
+controls, and real operator evaluation.
 
 ## Repository map
 
 | Path | Purpose |
 | --- | --- |
-| [`research/method.md`](research/method.md) | State-space and constraint-graph method |
-| [`research/case-study-01/`](research/case-study-01/) | First bounded case-study protocol |
-| [`research/related-work.md`](research/related-work.md) | Literature boundary and novelty discipline |
-| [`research/claim-policy.md`](research/claim-policy.md) | Evidence, disclosure, and falsification rules |
-| [`schemas/`](schemas/) | Machine-readable interface and trace contracts |
+| [`papers/`](papers/) | Public research note and source |
+| [`evidence/`](evidence/) | Sanitized aggregate result ledger |
+| [`research/method.md`](research/method.md) | Typed hybrid constraint-graph method |
+| [`research/case-study-01/`](research/case-study-01/) | Original bounded protocol |
+| [`research/related-work.md`](research/related-work.md) | Literature and novelty boundary |
+| [`research/claim-policy.md`](research/claim-policy.md) | Evidence and falsification rules |
+| [`schemas/`](schemas/) | Public interface and trace contracts |
 
-## Disclosure
+## Citation and license
 
-This is an early research program, not a validated systems framework. Planned studies are identified as planned. No benchmark result, causal claim, or hardware generalization should be inferred from the repository's architecture diagrams or protocols.
-
-## Citation
-
-If referencing the archive before a formal paper release, cite the repository and access date. A formal citation file will be added when the first manuscript is released.
-
-## License
-
-Text and diagrams are licensed under [CC BY-NC 4.0](LICENSE). Third-party works remain under their respective licenses.
+See [CITATION.cff](CITATION.cff). Text, figures, and sanitized evidence are
+released under [CC BY-NC 4.0](LICENSE).

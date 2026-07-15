@@ -1,0 +1,8 @@
+case_id,question,status,public_result,limitation
+03,Can a strong conventional stateful composition reproduce the declared capabilities?,supported,"Both systems passed all seven lifecycle capability gates.","This narrows novelty to representation and composition."
+04,Can a resident overlay improve a strong persistent-state baseline?,bounded_pass,"Primary median phase latency was 23.5% lower and peak traced Python allocation was 8.3% lower.","One Python host; total RSS and implementation complexity worsened."
+06,Can learned reliability safely gate sparse simulated decisions?,failed,"Confirmation coverage was 28.33% with three false-safe decisions.","The learned gate was rejected."
+06F,Can a deterministic boundary pool support safe selective decisions?,bounded_pass,"Confirmation coverage was 94.6% with 100% selective accuracy and zero false-safe decisions; maximum high-resolution access was 3.91%.","Simulator result with exact host verification."
+11,Can the governed vertical lifecycle close under declared software semantics?,bounded_pass,"Semantic trust fallback approval commit rollback and abstention gates passed; 149 sparse decisions 91 exact fallbacks 40 abstentions and 200 no-ops were observed.","Software and simulator only."
+12,Can a reflexive controller outperform a strong planning control?,tradeoff,"Safety rollback and sparse access passed but the adaptive-advantage and emergence gates failed.","No performance or emergent-capability claim."
+13,Can predictive state-to-action compilation reduce exact action evaluation?,preliminary_pass,"Median objective ratio to the strong control was 0.9957 with 18.9 versus 352.8 mean exact action evaluations.","One confirmation and one stress seed; development-only distillation."

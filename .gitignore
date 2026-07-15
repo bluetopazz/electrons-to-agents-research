@@ -3,3 +3,4 @@
 .env
 .env.*
 outputs/private/
+tmp/
