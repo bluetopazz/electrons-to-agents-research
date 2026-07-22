@@ -1,126 +1,89 @@
 # Electrons to Agents
 
-## Cross-Layer State-Aware Computing for Governed Decisions
+## Governed State, Fair Controls, and Bounded Counterfactual Execution
 
-**Ronnie Mack, Ronnie's Lab - July 2026**
-**Status: Public research note; not peer reviewed**
+**Ronnie Mack - Ronnie's Lab - July 21, 2026**<br>
+**Version 1.1.0 - corrected public research note - not peer reviewed**
 
 ## Abstract
 
-AI systems cross physical compute, numerical kernels, mutable state, permissions,
-evidence, model interfaces, and external decisions. Improvements inside one
-layer do not automatically survive the interfaces between them. Electrons to
-Agents (E2A) is a research method for representing those interfaces as typed,
-bounded contracts and testing the complete path through interventions and
-failure regimes. The current evidence combines stateful software comparisons,
-simulated sparse numerical execution, authenticated candidate surfaces, exact
-fallback, and governed proposal lifecycles. It supports a bounded architecture:
-explicit state and trust boundaries can preserve declared semantics across the
-tested software stack. It does not establish optical hardware advantage,
-production utility, autonomous action, or universal performance.
+Electrons to Agents (E2A) studies whether explicit state, evidence,
+authorization, numerical execution, and governed decisions can remain connected
+across a heterogeneous software stack. The corrected evidence rejects an
+intrinsic state-representation speed claim. Strong conventional systems can
+reproduce the lifecycle capabilities and the same adaptive transition work when
+they receive equivalent dependencies and propagation semantics. E2A retains a
+bounded systems contribution: one representation can preserve modeled semantic
+continuity, compact counterfactual branches, reduce selected validation or
+materialization costs, and bind numerical candidates to evidence, policy,
+approval, fallback, and modeled rollback. These results are software and
+simulator evidence, not production, security, or physical-hardware claims.
 
-## 1. The research problem
+## Canonical claim
 
-An operational agent does not act on text alone. It acts on a state revision,
-available evidence, permissions, uncertainty, prior commitments, and an allowed
-set of effects. A numerical backend sees a different surface: arrays, operators,
-precision, calibration, and readout budgets. Physical compute adds conversion,
-noise, drift, and material constraints. Treating these layers as one undifferentiated
-model hides where claims stop being valid.
+> Explicit state representation does not inherently or uniquely make computation faster. Equally capable conventional systems can reproduce the same incremental transition work. The supported advantages are conditional: exact modeled reuse, compact counterfactual storage, reduced validation or materialization overhead, governed transitions, and fallback when locality disappears.
 
-E2A instead represents a system as a typed hybrid constraint graph. Nodes are
-bounded local models. Edges declare units, state, uncertainty, provenance,
-validity domains, and fallback behavior. The research question is not whether
-one abstraction replaces every layer. It is whether claims can move across the
-stack without losing the conditions that made them true.
+## Why the interpretation changed
 
-The public execution pattern is:
+Case 03 showed that ordinary stateful software can reproduce the seven declared
+lifecycle capabilities. Case 04 then measured a local latency advantage against
+its original persistent-map control. That result remains historically valid,
+but it did not isolate representation as the cause.
+
+Case 14 introduced a stronger dynamic-slice control. The state-space virtual
+machine preserved modeled semantics and compact branching but executed 21.22%
+more transition work. Case 15 repaired the routing policy and gave the
+conventional control equivalent permission dependencies, value stabilization,
+and adaptive propagation. Executed transition work then became equal. Remaining
+differences came from immutable trace-block reuse, node inspection, and branch
+representation.
+
+## Evidence sequence
+
+| Case | Question | Public result | Boundary |
+| --- | --- | --- | --- |
+| 03 | Capability control | Conventional stateful software matched all seven lifecycle capabilities. | E2A unifies; it does not uniquely create them. |
+| 04 | Original timing | 23.5% lower median phase latency against the original persistent-map control. | Valid local measurement, not intrinsic speed evidence. |
+| 13 | Predictive state | 20 confirmation and 20 stress seeds; 18.66 vs 352.8 mean exact evaluations. | Bounded software mechanism; no broad predictive claim. |
+| 14 | Fairer control | Zero modeled semantic failures; 1.2122x executed work; 0.0145 branch-byte ratio. | Semantic pass, efficiency fail. |
+| 15 | Equal propagation | 1.0000x executed work, 0.1534 inspection ratio, 0.0525 branch-byte ratio. | Work parity; storage and validation differences remain. |
+| 15L | Secondary timing | 0.6965 latency ratio on the stable two-worker recovery subset. | Post-preregistration subset; implementation-specific. |
+
+## System contract
 
 ```text
-physical and numerical constraints
-  -> resident state and affected closure
-  -> authorized operational projection
+declared modeled state
+  -> complete affected closure or full replay
+  -> authorized numerical projection
   -> authenticated candidate surface
   -> evidence-backed proposal
-  -> approval, commit, rollback, or abstention
+  -> approval, commit, modeled rollback, or abstention
 ```
 
-Identity, unrestricted evidence, and commit authority remain on the governed
-host. The numerical layer receives an opaque projection and returns candidates
-plus integrity and validity metadata. Unsupported numerical regimes fall back
-to an exact path. Trust failures abstain.
+The numerical layer never receives unrestricted identity, evidence, or commit
+authority. The governed host preserves those responsibilities and may use an
+exact path or abstain when a semantic, numerical, or trust gate fails.
 
-## 2. Evidence ladder
+## What remains supported
 
-The program deliberately retained strong controls and failed experiments.
+- Exact modeled reuse when state is sufficient and dependencies are complete.
+- Compact counterfactual branches through shared immutable state and deltas.
+- Reduced inspection or materialization in selected implementations.
+- Evidence-bound proposals, authorization, fallback, abstention, and modeled rollback.
 
-First, a conventional stateful composition reproduced all seven declared
-lifecycle capabilities. This rejected any claim that resident state alone
-creates branching, permissions, rollback, or path dependence. A later paired
-Python study compared a resident baseline with typed deltas against a strong
-persistent-map control. On the preregistered 8,192-entity, 64-branch workload,
-the resident overlay reduced median phase latency by 23.5% and peak traced
-allocation by 8.3%. Total process RSS was worse, implementation complexity was
-higher, and two transfer cells favored the control. The correct result is a
-bounded crossover, not universal superiority.
+## What is not claimed
 
-Second, the program tested a sparse simulated numerical decision boundary.
-Dense rank preservation was not enough: a learned reliability model produced
-three false-safe confirmation decisions at 28.33% coverage. That gate failed.
-A deterministic boundary pool then converted uncertainty into a candidate set
-for exact host verification. In the tested confirmation cohort it reached
-94.6% coverage, 100% selective accuracy, zero false-safe decisions, and a 3.91%
-maximum high-resolution access bound. The exact host check remains part of the
-mechanism; the result is not a physical OPU advantage.
+- Inherent or universal speed from explicit state representation.
+- A capability unavailable to equally capable conventional systems.
+- Physical optical speed, energy, fabrication, or production advantage.
+- Production security or rollback of unmodeled external effects.
 
-Third, a governed vertical campaign joined affected-closure propagation,
-authenticated sparse candidate generation, evidence reattachment, explicit
-approval, commit, rollback, exact fallback, and abstention. All declared gates
-passed in software and simulation. The 480-transition campaign produced 149
-sparse decisions, 91 exact fallbacks, 40 governance abstentions, and 200 no-ops.
-This establishes tested vertical closure, not autonomous action or production
-security.
+## Open work
 
-Finally, two experiments tested whether the stack could modify its own bounded
-runtime configuration. The reflexive controller retained safety and exact
-rollback but did not beat a strong planning control; its primary advantage and
-emergence gates failed. A predictive state-to-action representation later
-matched the planning objective within the declared tolerance while reducing
-mean exact action evaluations from 352.8 to 18.9. That result is preliminary:
-the learned representation used development-only distillation and the held-out
-confirmation and stress cohorts contained one seed each.
+The next gates are independent reproduction, fully preregistered order-balanced
+timing, independently implemented controls, less favorable locality regimes,
+distributed and nondeterministic state, and external-effect semantics. The
+separate formal-core draft remains unpublished pending independent proof review.
 
-## 3. What is novel and what is not
-
-Incremental computation, persistent state, hybrid systems, access control,
-retrieval, selective prediction, and photonic linear operators each have deep
-prior literatures. E2A does not claim to replace them. Its contribution is the
-experimental composition boundary: state revision, dependency closure,
-authorization, numerical eligibility, sparse materialization, evidence,
-integrity, proposal authority, fallback, and rollback are tested as one
-contract rather than discussed as adjacent concerns.
-
-The negative results are structurally important. The conventional control
-matched the capabilities. The first sparse-decision reliability gate failed.
-The reflexive controller lost its primary comparison. Dense, cold, or
-materialization-heavy regimes can erase state-aware gains. These outcomes define
-where the method should fall back rather than where an attractive narrative
-would prefer it to continue.
-
-## 4. Research boundary and next work
-
-The current archive supports a software and simulator architecture. It does not
-support claims of fabricated hardware, optical speed or energy advantage,
-production security, broad predictive superiority, consciousness, or unrestricted
-self-modification. Product-specific operational compilation and commercial
-workflows are intentionally outside the public archive.
-
-The next decisive work is straightforward to state and difficult to satisfy:
-replicate the software crossover on x86 Linux with stronger controls; enlarge
-the predictive held-out cohorts; validate the sparse boundary with measured
-device data; transfer the contract to another application family; and subject
-the governance path to independent security and operator review.
-
-E2A should therefore be read as a disciplined public research program: a way to
-connect electrons, state, evidence, and decisions while keeping every claim
-attached to the boundary that earned it.
+See `CORRECTION.md`, `EVIDENCE_LEDGER.md`, `LIMITATIONS.md`, and
+`evidence/case-summary.csv` for the complete public claim boundary.

@@ -1,38 +1,51 @@
 # Canonical Claim
 
 Electrons to Agents is a cross-layer research method for composing bounded
-models of physical compute, numerical execution, state transition, authorization,
-evidence, and agent decision. Each layer exposes a typed contract with declared
-units, state, uncertainty, provenance, validity conditions, and fallback rules.
+models of state transition, authorization, evidence, numerical execution, and
+governed decision lifecycle.
 
-The present evidence supports a narrower systems claim:
+The current evidence supports this claim:
 
-> Within the tested software and simulator studies, explicit state and trust
-> boundaries can preserve semantic consistency across incremental execution,
-> sparse candidate generation, evidence reattachment, proposal approval,
-> commit, rollback, and abstention. The result is conditional on declared state,
-> authenticated interfaces, exact fallback, and host-side governance.
+> Explicit state representation does not inherently or uniquely make
+> computation faster. Equally capable conventional systems can reproduce the
+> same incremental transition work. Under complete declared dependencies and a
+> sufficient modeled state, E2A can preserve exact local reuse, compact
+> counterfactual storage, reduce selected validation or materialization costs,
+> and bind proposals to evidence, policy, approval, fallback, and modeled
+> rollback. These advantages are conditional and disappear or change when
+> locality, output demand, or implementation boundaries change.
 
-## What makes the method useful
+## Fair-control interpretation
 
-Cross-layer systems often fail at interfaces rather than inside one component.
-E2A therefore treats interface contracts as first-class research objects:
+Case 03 showed that ordinary stateful software can reproduce the declared
+lifecycle capabilities. Case 14 then showed that a state-space virtual machine
+could preserve semantics and branch compaction while executing 21.22% more
+transition work than a strong dynamic-slice control. Case 15 gave the
+conventional control the same adaptive propagation semantics; executed work
+became exactly equal. The remaining measured differences came from trace-block
+reuse, node inspection, and branch representation rather than an intrinsic
+state-space reduction in transition work.
 
-- numerical backends receive opaque authorized state rather than unrestricted
-  identity or evidence;
-- state changes propagate through declared dependency closures;
-- candidate outputs carry validity and integrity metadata;
-- the host reattaches evidence and performs exact verification where required;
-- approval and commit remain outside the numerical backend;
-- uncertainty, unsupported regimes, or trust failures trigger fallback or
-  abstention rather than silent continuation.
+Case 04's 23.5% local latency reduction remains a valid measurement against its
+original Python persistent-map control. Later fair-control evidence prevents
+using it to infer that explicit state representation itself causes speed.
+
+## What is supported
+
+- Conditional semantic equivalence to full replay over declared modeled state.
+- Compact branch representation through shared immutable state and deltas.
+- Reduced inspection or materialization in selected implementations.
+- Versioned proposals, authorization checks, evidence binding, exact fallback,
+  abstention, and rollback over retained modeled state.
+- Workload-specific performance measurements with explicit controls and
+  failure boundaries.
 
 ## What is not claimed
 
+- No inherent or universal state-representation speedup.
+- No unique capability unavailable to equally capable conventional systems.
 - No fabricated optical device or measured optical speed or energy advantage.
-- No universal superiority over electronic, database, workflow, or persistent
-  state systems.
-- No autonomous business action, consciousness, or unrestricted self-modification.
-- No production security or general noninterference theorem.
-- No broad predictive advantage from the small Case 13 held-out cohort.
+- No production security or general side-channel noninterference theorem.
+- No rollback of unmodeled external messages, payments, or physical actions.
+- No broad predictive advantage from the Case 13 software study.
 - No claim that the complete system has been independently reproduced.

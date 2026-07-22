@@ -1,22 +1,23 @@
 # Electrons to Agents
 
-**A public research archive for cross-layer, state-aware AI systems.**
+**A public research archive for governed, state-aware computing.**
 
-Electrons to Agents (E2A) studies how constraints move from physical compute
-and numerical execution into stateful software, governed proposals, and agent
-decisions. The program asks whether those layers can be composed without losing
-units, uncertainty, provenance, authorization, fallback behavior, or the right
-to abstain.
+Electrons to Agents (E2A) studies how explicit state, evidence, authorization,
+numerical execution, and governed decisions can remain connected across a
+heterogeneous software stack.
 
-> E2A is a cross-layer research method, not a claim that one representation
-> replaces hardware models, runtimes, policy systems, or agent architectures.
-> Each layer retains a bounded contract, and system-level claims are admitted
-> only when the complete path survives declared evidence gates.
+> Explicit state representation does not inherently or uniquely make
+> computation faster. Equally capable conventional systems can reproduce the
+> same incremental transition work. The supported advantages are conditional:
+> exact modeled reuse, compact counterfactual storage, reduced validation or
+> materialization overhead, governed transitions, and fallback when locality
+> disappears.
 
 ## Read first
 
-- [Public research note](papers/electrons-to-agents.pdf)
+- [Corrected public research note](papers/electrons-to-agents.pdf)
 - [Research note source](papers/ELECTRONS_TO_AGENTS.md)
+- [Correction record](CORRECTION.md)
 - [Canonical claim](CLAIM.md)
 - [Evidence ledger](EVIDENCE_LEDGER.md)
 - [Limitations](LIMITATIONS.md)
@@ -24,64 +25,51 @@ to abstain.
 - [Research method](research/method.md)
 - [Claim policy](research/claim-policy.md)
 
+## What the evidence supports
+
+- A strong conventional stateful control reproduced all seven declared
+  lifecycle capabilities. E2A unifies those capabilities; it does not uniquely
+  create them.
+- The Case 04 resident overlay measured 23.5% lower median phase latency against
+  its original persistent-map control. That bounded measurement remains valid,
+  but it is not evidence that state representation inherently causes speed.
+- Case 14 preserved modeled semantics and compact branching but performed
+  1.2122 times the transition work of a stronger dynamic-slice control.
+- Case 15 gave the conventional control equivalent adaptive propagation. E2A
+  then matched executed work, inspected fewer nodes, and retained substantially
+  fewer branch bytes. Its latency result is secondary and tied to a disclosed
+  post-preregistration recovery subset.
+- Governed software and simulator studies preserved declared trust, fallback,
+  approval, commit, rollback, and abstention boundaries.
+
 ## Program map
 
 ```text
-physical and numerical constraints
-        -> state-aware execution
-        -> authorized operational state
-        -> authenticated candidate surfaces
+declared modeled state
+        -> complete affected closure or full replay
+        -> authorized numerical projection
+        -> authenticated candidate surface
         -> evidence-backed proposal
-        -> approval, commit, rollback, or abstention
+        -> approval, commit, modeled rollback, or abstention
 ```
 
-The numerical layer never receives identity, unrestricted evidence, or commit
-authority. The governed host retains those responsibilities and may fall back
-to an exact electronic path or abstain when a trust or validity gate fails.
-
-## What the evidence currently supports
-
-- A strong conventional stateful control reproduced the declared lifecycle
-  capabilities, narrowing the novelty claim to representation and composition.
-- In one preregistered Python branch workload, a resident overlay reduced
-  median phase latency by 23.5% and peak traced allocation by 8.3%; total RSS
-  and implementation complexity did not improve.
-- Early simulated sparse-decision studies failed reliability gates. A later
-  deterministic boundary certificate reached zero false-safe decisions in the
-  tested held-out cohorts while retaining a 3.91% high-resolution access bound.
-- A governed software/simulator stack passed its declared semantic, trust,
-  fallback, approval, commit, and rollback gates. This is vertical software
-  closure, not autonomous action or optical hardware advantage.
-- A reflexive controller preserved safety and rollback but lost to its strong
-  planning control. A later predictive representation matched the control
-  objective within the declared tolerance using fewer exact action evaluations,
-  but the held-out cohort is still too small for a broad claim.
+The numerical layer never receives unrestricted identity, evidence, or commit
+authority. The governed host retains those responsibilities and may use an
+exact path or abstain when a semantic, numerical, or trust gate fails.
 
 ## Archive boundary
 
-This repository is the curated public surface. It contains methods, papers,
-schemas, claim boundaries, and sanitized aggregate evidence. Product-specific
-operational compilers, private datasets, customer workflows, credentials, raw
-timing logs, machine paths, and commercial implementation details are excluded.
+This repository contains methods, papers, schemas, correction records, and
+sanitized aggregate evidence. It excludes product-specific operational
+compilers, private datasets, customer workflows, credentials, raw timing logs,
+machine paths, and commercial implementation details.
 
-The public result is a research direction with bounded evidence, not a finished
-framework. The strongest open questions are physical-device validation,
-independent reproduction, broader workload transfer, stronger conventional
-controls, and real operator evaluation.
-
-## Repository map
-
-| Path | Purpose |
-| --- | --- |
-| [`papers/`](papers/) | Public research note and source |
-| [`evidence/`](evidence/) | Sanitized aggregate result ledger |
-| [`research/method.md`](research/method.md) | Typed hybrid constraint-graph method |
-| [`research/case-study-01/`](research/case-study-01/) | Original bounded protocol |
-| [`research/related-work.md`](research/related-work.md) | Literature and novelty boundary |
-| [`research/claim-policy.md`](research/claim-policy.md) | Evidence and falsification rules |
-| [`schemas/`](schemas/) | Public interface and trace contracts |
+The public result is a bounded research program, not a finished framework or a
+universal performance claim. Independent reproduction, broader workload
+transfer, production security review, and physical-device validation remain
+open.
 
 ## Citation and license
 
-See [CITATION.cff](CITATION.cff). Text, figures, and sanitized evidence are
-released under [CC BY-NC 4.0](LICENSE).
+See [CITATION.cff](CITATION.cff). Text and sanitized evidence are released under
+[CC BY-NC 4.0](LICENSE).
