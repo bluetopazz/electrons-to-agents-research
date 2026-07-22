@@ -30,11 +30,11 @@ heterogeneous software stack.
 - A strong conventional stateful control reproduced all seven declared
   lifecycle capabilities. E2A unifies those capabilities; it does not uniquely
   create them.
-- The Case 04 resident overlay measured 23.5% lower median phase latency against
-  its original persistent-map control. That bounded measurement remains valid,
-  but it is not evidence that state representation inherently causes speed.
-- Case 14 preserved modeled semantics and compact branching but performed
-  1.2122 times the transition work of a stronger dynamic-slice control.
+- The Case 04 resident overlay measured lower local latency against its original
+  persistent-map control. That bounded measurement remains valid, but it is not
+  evidence that state representation inherently causes speed.
+- Case 14 preserved modeled semantics and compact branching but performed more
+  transition work than a stronger dynamic-slice control.
 - Case 15 gave the conventional control equivalent adaptive propagation. E2A
   then matched executed work, inspected fewer nodes, and retained substantially
   fewer branch bytes. Its latency result is secondary and tied to a disclosed

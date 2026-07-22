@@ -10,8 +10,8 @@ same semantic information and output contract.
 
 ## Performance boundary
 
-Case 04 is one Python implementation on one Apple Silicon host. Its 23.5%
-latency measurement remains bounded to the original persistent-map control.
+Case 04 is one Python implementation on one Apple Silicon host. Its lower local
+latency remains bounded to the original persistent-map control.
 Case 14 later failed its efficiency gate against a stronger dynamic-slice
 control. Case 15 reached executed-work parity against an equally adaptive
 control and retained storage and inspection differences. Its latency result is

@@ -31,8 +31,8 @@ its original persistent-map control. That result remains historically valid,
 but it did not isolate representation as the cause.
 
 Case 14 introduced a stronger dynamic-slice control. The state-space virtual
-machine preserved modeled semantics and compact branching but executed 21.22%
-more transition work. Case 15 repaired the routing policy and gave the
+machine preserved modeled semantics and compact branching but executed more
+transition work. Case 15 repaired the routing policy and gave the
 conventional control equivalent permission dependencies, value stabilization,
 and adaptive propagation. Executed transition work then became equal. Remaining
 differences came from immutable trace-block reuse, node inspection, and branch
@@ -43,11 +43,11 @@ representation.
 | Case | Question | Public result | Boundary |
 | --- | --- | --- | --- |
 | 03 | Capability control | Conventional stateful software matched all seven lifecycle capabilities. | E2A unifies; it does not uniquely create them. |
-| 04 | Original timing | 23.5% lower median phase latency against the original persistent-map control. | Valid local measurement, not intrinsic speed evidence. |
-| 13 | Predictive state | 20 confirmation and 20 stress seeds; 18.66 vs 352.8 mean exact evaluations. | Bounded software mechanism; no broad predictive claim. |
-| 14 | Fairer control | Zero modeled semantic failures; 1.2122x executed work; 0.0145 branch-byte ratio. | Semantic pass, efficiency fail. |
-| 15 | Equal propagation | 1.0000x executed work, 0.1534 inspection ratio, 0.0525 branch-byte ratio. | Work parity; storage and validation differences remain. |
-| 15L | Secondary timing | 0.6965 latency ratio on the stable two-worker recovery subset. | Post-preregistration subset; implementation-specific. |
+| 04 | Original timing | Lower local latency against the original persistent-map control. | Valid local measurement, not intrinsic speed evidence. |
+| 13 | Predictive state | Expanded confirmation and stress cohorts reduced exact evaluations. | Bounded software mechanism; no broad predictive claim. |
+| 14 | Fairer control | Semantic agreement and compact branches, but more executed work. | Semantic pass, efficiency fail. |
+| 15 | Equal propagation | Equal transition work with lower inspection and branch storage. | Work parity; storage and validation differences remain. |
+| 15L | Secondary timing | Lower latency on a stable post-crash recovery subset. | Post-preregistration subset; implementation-specific. |
 
 ## System contract
 

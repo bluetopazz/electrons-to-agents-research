@@ -19,16 +19,17 @@ The current evidence supports this claim:
 
 Case 03 showed that ordinary stateful software can reproduce the declared
 lifecycle capabilities. Case 14 then showed that a state-space virtual machine
-could preserve semantics and branch compaction while executing 21.22% more
-transition work than a strong dynamic-slice control. Case 15 gave the
-conventional control the same adaptive propagation semantics; executed work
-became exactly equal. The remaining measured differences came from trace-block
-reuse, node inspection, and branch representation rather than an intrinsic
-state-space reduction in transition work.
+could preserve semantics and branch compaction while executing more transition
+work than a strong dynamic-slice control. Case 15 gave the conventional control
+the same adaptive propagation semantics; executed work became equal. The
+remaining measured differences came from trace-block reuse, node inspection,
+and branch representation rather than an intrinsic state-space reduction in
+transition work.
 
-Case 04's 23.5% local latency reduction remains a valid measurement against its
-original Python persistent-map control. Later fair-control evidence prevents
-using it to infer that explicit state representation itself causes speed.
+Case 04's local latency result remains a valid measurement against its original
+Python persistent-map control. Later fair-control evidence prevents using it to
+infer that explicit state representation itself causes speed. Exact historical
+measurements remain in the correction record and evidence ledger.
 
 ## What is supported
 

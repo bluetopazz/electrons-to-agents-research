@@ -53,31 +53,31 @@ EVIDENCE_ROWS = [
     (
         "04",
         "Original timing",
-        "23.5% lower median phase latency against the original persistent-map control.",
+        "Lower local latency against the original persistent-map control.",
         "Valid local measurement, not intrinsic speed evidence.",
     ),
     (
         "13",
         "Predictive state",
-        "20 confirmation and 20 stress seeds; 18.66 vs 352.8 mean exact evaluations.",
+        "Expanded confirmation and stress cohorts reduced exact evaluations.",
         "Bounded software mechanism; no broad predictive claim.",
     ),
     (
         "14",
         "Fairer control",
-        "Zero modeled semantic failures; 1.2122x executed work; 0.0145 branch-byte ratio.",
+        "Semantic agreement and compact branches, but more executed work.",
         "Semantic pass, efficiency fail.",
     ),
     (
         "15",
         "Equal propagation",
-        "1.0000x executed work, 0.1534 inspection ratio, 0.0525 branch-byte ratio.",
+        "Equal transition work with lower inspection and branch storage.",
         "Work parity; storage and validation differences remain.",
     ),
     (
         "15L",
         "Secondary timing",
-        "0.6965 latency ratio on the stable two-worker recovery subset.",
+        "Lower latency on a stable post-crash recovery subset.",
         "Post-preregistration subset; implementation-specific.",
     ),
 ]
@@ -137,8 +137,8 @@ its original persistent-map control. That result remains historically valid,
 but it did not isolate representation as the cause.
 
 Case 14 introduced a stronger dynamic-slice control. The state-space virtual
-machine preserved modeled semantics and compact branching but executed 21.22%
-more transition work. Case 15 repaired the routing policy and gave the
+machine preserved modeled semantics and compact branching but executed more
+transition work. Case 15 repaired the routing policy and gave the
 conventional control equivalent permission dependencies, value stabilization,
 and adaptive propagation. Executed transition work then became equal. Remaining
 differences came from immutable trace-block reuse, node inspection, and branch
@@ -344,20 +344,20 @@ def build_pdf() -> None:
         evidence_table,
         Paragraph("05 / THE CORRECTION", s["section"]),
         Paragraph(
-            "Case 04 remains a valid local benchmark: the resident overlay measured 23.5% lower median phase latency against its original Python persistent-map control. That comparison did not isolate explicit state representation as the cause, and it cannot support an inherent speed claim.",
+            "Case 04 remains a valid local benchmark: the resident overlay measured lower local latency against its original Python persistent-map control. That comparison did not isolate explicit state representation as the cause, and it cannot support an inherent speed claim. Exact measurements remain in the correction record and evidence ledger.",
             s["body"],
         ),
         Paragraph(
-            "Case 14 made the control stronger and exposed a regression: the state-space VM executed 1.2122 times as much transition work. Case 15 then gave the conventional system equivalent dependency granularity, value stabilization, and adaptive propagation. Executed work became 1.0000 times the control. Remaining differences were inspection and branch-storage mechanisms.",
+            "Case 14 made the control stronger and exposed a regression: the state-space VM executed more transition work. Case 15 then gave the conventional system equivalent dependency granularity, value stabilization, and adaptive propagation. Executed work became equal. Remaining differences were inspection and branch-storage mechanisms.",
             s["body"],
         ),
         Paragraph(
-            "Case 15 also measured a 0.6965 latency ratio, but that number is secondary. After a host crash, the accepted timing population was restricted post-preregistration to confirmation seeds 16010-16020 generated under a stable two-worker configuration.",
+            "Case 15 also measured lower latency, but that result is secondary. After a host crash, the accepted timing population was restricted post-preregistration to a stable two-worker subset.",
             s["body"],
         ),
         Paragraph("06 / PREDICTIVE EVIDENCE", s["section"]),
         Paragraph(
-            "Case 13 now includes 20 confirmation and 20 stress seeds. The predictive representation matched the strong planning objective within the declared bound while reducing mean exact evaluations from 352.8 to 18.66. The representation was distilled on development data and remains a bounded software result, not a broad predictive or hardware claim.",
+            "Case 13 now includes expanded confirmation and stress cohorts. The predictive representation matched the strong planning objective within the declared bound while reducing exact evaluations. The representation was distilled on development data and remains a bounded software result, not a broad predictive or hardware claim.",
             s["body"],
         ),
         PageBreak(),
