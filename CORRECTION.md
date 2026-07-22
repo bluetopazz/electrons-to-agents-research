@@ -1,6 +1,6 @@
 # Correction Record
 
-**Issued:** July 21, 2026  
+**Issued:** July 21, 2026
 **Applies to:** Electrons to Agents public research note, version 1.0.0
 
 This correction changes the interpretation of the public performance evidence.
